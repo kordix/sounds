@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="data:;base64,=">
+    <style>
+        button {
+            margin:2px;
+        }
+        .red{
+            color:red;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div id="app">
+
+        <button @click="playaudio('wololo')">Wololo</button>
+        <button @click="playaudio('pracapraca')">Praca praca</button>
+        <button @click="playaudio('cj')">CJ</button>
+        <button @click="playaudio('heide')">Heide</button>
+        <button @click="playaudio('cj2')">CJ2</button>
+
+        <div>
+            <button class="red"@click="playaudio('doroboty')">do roboty</button>
+            <button class="red" @click="playaudio('tatu')">nas nie dogoniat</button>
+
+        </div>
+
+
+
+
+
+
+    </div>
+
+
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12/dist/vue.js"></script> -->
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <script>
+
+        const app = Vue.createApp({
+            data(){
+
+            },
+            methods:{
+                playaudio(audio){
+                    var audio = new Audio(`sounds/${audio}.mp3`);
+                    audio.play();
+                }
+            }
+        })
+
+        app.mount('#app');
+        
+    </script>
+    
+</body>
+</html>
